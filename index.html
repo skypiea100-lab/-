@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>시험 배점 조합 생성기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>시험 배점 조합 생성기</h1>
+
+    <div class="input-box">
+      <label for="totalScore">총점</label>
+      <input id="totalScore" type="number" value="100" />
+    </div>
+
+    <div class="input-box">
+      <label for="questionCount">문항 수</label>
+      <input id="questionCount" type="number" value="30" />
+    </div>
+
+    <div class="input-box">
+      <label for="scoreList">사용할 배점</label>
+      <input id="scoreList" type="text" value="2,3,4" />
+      <p class="hint">예: 2,3,4 또는 3,4,5</p>
+    </div>
+
+    <button onclick="generateCombinations()">조합 생성</button>
+
+    <div id="summary"></div>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
